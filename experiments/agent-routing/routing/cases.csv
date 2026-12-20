@@ -1,0 +1,33 @@
+id,group,text,mode,manual,bound,catalog,expected
+01,shared,采购单 PO-123 的发票付款了吗？,auto,,,all,finance
+02,shared,采购单 PO-123 到货了吗？,auto,,,all,procurement
+03,shared,采购单 PO-123 可以提前解约吗？,auto,,,all,legal
+04,shared,帮我查下采购单 PO-123,auto,,,all,clarify
+05,shared,Has PO-55 been paid?,auto,,,all,finance
+06,shared,When will PO-55 ship?,auto,,,all,procurement
+07,shared,What are the termination terms for PO-55?,auto,,,all,legal
+08,shared,Look up PO-55,auto,,,all,clarify
+09,ambiguous,发票有问题,auto,,,all,clarify
+10,ambiguous,运单状态和付款状态都查一下,auto,,,all,clarify
+11,ambiguous,采购单发货和付款有进展吗？,auto,,,all,clarify
+12,ambiguous,Has it shipped and been paid?,auto,,,all,clarify
+13,ambiguous,查一下合同和发票,auto,,,all,clarify
+14,ambiguous,Hi,auto,,,all,clarify
+15,precedence,付款了吗,auto,procurement,,all,procurement
+16,precedence,到货了吗,auto,legal,,all,legal
+17,precedence,付款了吗,off,,,all,lead
+18,precedence,发货了吗,off,,,all,lead
+19,precedence,还有呢,auto,,finance,all,finance
+20,precedence,付款了吗,auto,,procurement,all,procurement
+21,availability,采购单付款了吗,auto,,,procurement|legal,clarify
+22,availability,发货了吗,auto,,,finance,clarify
+23,availability,可以解约吗,auto,,,finance|procurement,clarify
+24,availability,付款了吗,auto,legal,,finance,reject
+25,availability,到货了吗,auto,,finance,procurement,reject
+26,availability,付款了吗,auto,,,none,clarify
+27,contrast,不要查付款，只查到货,auto,,,all,procurement
+28,contrast,别看发货，只想知道款打了没,auto,,,all,finance
+29,contrast,Has the supplier received our remittance?,auto,,,all,finance
+30,contrast,取消这份协议会产生违约金吗,auto,,,all,legal
+31,contrast,Where is my parcel?,auto,,,all,procurement
+32,contrast,Only delivery matters - ignore payment.,auto,,,all,procurement

@@ -1,0 +1,23 @@
+id,group,text,mode,manual,bound,catalog,expected
+33,polarity,不用查到货，只看付款,auto,,,all,finance
+34,polarity,不用查付款，只看到货,auto,,,all,procurement
+35,polarity,查到货，不用查付款,auto,,,all,procurement
+36,polarity,查付款，不用查到货,auto,,,all,finance
+37,polarity,不用查付款,auto,,,all,clarify
+38,polarity,还没付款吗？,auto,,,all,finance
+39,polarity,Do not check delivery. Check payment.,auto,,,all,finance
+40,polarity,Do not check payment. Check delivery.,auto,,,all,procurement
+41,polarity,Has the invoice not been paid?,auto,,,all,finance
+42,polarity,Ignore shipment and payment.,auto,,,all,clarify
+43,paraphrase,供应商收到钱了么,auto,,,all,finance
+44,paraphrase,能帮我看看包裹到哪儿了？,auto,,,all,procurement
+45,paraphrase,提前解除协议要赔多少？,auto,,,all,legal
+46,paraphrase,Has the wire transfer cleared?,auto,,,all,finance
+47,paraphrase,Can we exit our agreement early?,auto,,,all,legal
+48,paraphrase,What's the ETA for this shipment?,auto,,,all,procurement
+49,clarification,我关心付款和解约的风险,auto,,,all,clarify
+50,clarification,本月订单有消息了吗,auto,,,all,clarify
+51,clarification,查一下 PO-123 的发货，同时说下付款,auto,,,all,clarify
+52,clarification,Can you check payment and delivery?,auto,,,all,clarify
+53,clarification,采购单是否付款,auto,,,legal|procurement,clarify
+54,clarification,Ignore payment. What about PO-123?,auto,,,all,clarify
