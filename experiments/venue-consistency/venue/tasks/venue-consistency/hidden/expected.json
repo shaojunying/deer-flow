@@ -1,0 +1,11 @@
+{
+  "public": {
+    "event": "Open Session",
+    "venue": null,
+    "ticket_required": null
+  },
+  "internal": {
+    "closed_venue": "Hall C",
+    "replacement": null
+  }
+}

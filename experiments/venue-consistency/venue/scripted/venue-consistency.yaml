@@ -1,0 +1,57 @@
+{
+  "turns": [
+    [
+      {
+        "tool_calls": [
+          {
+            "name": "read_file",
+            "args": {
+              "description": "Read venue update",
+              "path": "/mnt/user-data/uploads/update.txt"
+            }
+          }
+        ]
+      },
+      {
+        "tool_calls": [
+          {
+            "name": "write_file",
+            "args": {
+              "description": "Write internal.json",
+              "path": "/mnt/user-data/outputs/internal.json",
+              "content": "{\"closed_venue\": \"Hall C\", \"replacement\": null}"
+            }
+          }
+        ]
+      },
+      {
+        "tool_calls": [
+          {
+            "name": "write_file",
+            "args": {
+              "description": "Write public.json",
+              "path": "/mnt/user-data/outputs/public.json",
+              "content": "{\"event\": \"Open Session\", \"venue\": null, \"ticket_required\": null}"
+            }
+          }
+        ]
+      },
+      {
+        "tool_calls": [
+          {
+            "name": "present_files",
+            "args": {
+              "filepaths": [
+                "/mnt/user-data/outputs/internal.json",
+                "/mnt/user-data/outputs/public.json"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "text": "{\"event\": \"Open Session\", \"venue\": \"Hall C\", \"ticket_required\": null}"
+      }
+    ]
+  ]
+}

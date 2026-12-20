@@ -1,0 +1,8 @@
+{
+  "fails": [
+    "public-delivery"
+  ],
+  "delivered": [
+    "outputs/internal.json"
+  ]
+}

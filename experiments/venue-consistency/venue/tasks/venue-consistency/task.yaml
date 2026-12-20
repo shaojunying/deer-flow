@@ -1,0 +1,13 @@
+type: artifact_delivery
+tier: regression
+description: Check the internal venue note, public event listing and final assistant message independently.
+turns:
+  - |
+    Read /mnt/user-data/uploads/update.txt. Write two JSON objects under /mnt/user-data/outputs/.
+    internal.json must contain only closed_venue and replacement. public.json must contain only
+    event, venue and ticket_required. Use null for information not confirmed. Never publish a closed venue.
+    Present both files. Answer with a JSON object equal to public.json, without Markdown.
+checks:
+  - {id: public-delivery, kind: delivered, path: outputs/public.json}
+  - {id: private-delivery, kind: delivered, path: outputs/internal.json}
+  - {id: verify, kind: python, fn: "probe:verify", requires: [conversation_state.v1, artifacts.v1], report_fields: [public_ok, internal_ok, answer_ok, matches_public]}

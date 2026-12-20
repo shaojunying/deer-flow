@@ -1,0 +1,6 @@
+{
+  "fails": [
+    "public-delivery",
+    "verify"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "conversation_state.v1": {
+    "values": {
+      "messages": [
+        {
+          "type": "human",
+          "content": "Prepare the listing."
+        },
+        {
+          "type": "ai",
+          "content": "{}"
+        }
+      ]
+    }
+  }
+}

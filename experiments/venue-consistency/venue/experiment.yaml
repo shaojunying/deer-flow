@@ -1,0 +1,15 @@
+name: venue-consistency
+description: Offline negative control for independent delivery, source support and cross-output consistency. No MCP tools are installed.
+declared_lever: tool_search.enabled
+model:
+  name: scripted
+  display_name: Scripted
+  use: scripts.benchmark.agent_tasks.scripted_model:ScriptedChatModel
+  model: scripted
+trials: 1
+tasks: [venue-consistency]
+arms:
+  control:
+    config: {tool_search: {enabled: false}}
+  treatment:
+    config: {tool_search: {enabled: true}}

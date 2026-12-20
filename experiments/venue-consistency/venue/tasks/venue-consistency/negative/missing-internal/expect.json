@@ -1,0 +1,6 @@
+{
+  "fails": [
+    "private-delivery",
+    "verify"
+  ]
+}
