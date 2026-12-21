@@ -1,0 +1,182 @@
+[
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "finance",
+      "procurement"
+    ],
+    "classification_count": 2,
+    "late_classification": false,
+    "admitted_role": "finance",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "finance",
+      "finance"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "finance",
+    "first_classified_won": true,
+    "correct_for_payment": true
+  },
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "finance",
+      "procurement"
+    ],
+    "classification_count": 2,
+    "late_classification": false,
+    "admitted_role": "procurement",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "procurement",
+      "procurement"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "procurement",
+    "first_classified_won": false,
+    "correct_for_payment": false
+  },
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "procurement",
+      "finance"
+    ],
+    "classification_count": 2,
+    "late_classification": false,
+    "admitted_role": "finance",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "finance",
+      "finance"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "finance",
+    "first_classified_won": false,
+    "correct_for_payment": true
+  },
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "procurement",
+      "finance"
+    ],
+    "classification_count": 2,
+    "late_classification": false,
+    "admitted_role": "procurement",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "procurement",
+      "procurement"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "procurement",
+    "first_classified_won": true,
+    "correct_for_payment": false
+  },
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "finance",
+      "procurement"
+    ],
+    "classification_count": 2,
+    "late_classification": true,
+    "admitted_role": "finance",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "finance",
+      "finance"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "finance",
+    "first_classified_won": true,
+    "correct_for_payment": true
+  },
+  {
+    "mode": "auto",
+    "classifier_completions": [
+      "procurement",
+      "finance"
+    ],
+    "classification_count": 2,
+    "late_classification": true,
+    "admitted_role": "procurement",
+    "post_statuses": [
+      200
+    ],
+    "caller_roles": [
+      "procurement",
+      "procurement"
+    ],
+    "same_run_id": true,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "procurement",
+    "first_classified_won": true,
+    "correct_for_payment": false
+  },
+  {
+    "mode": "explicit",
+    "classifier_completions": [],
+    "classification_count": 0,
+    "late_classification": false,
+    "admitted_role": "finance",
+    "post_statuses": [
+      200,
+      409
+    ],
+    "caller_roles": [
+      "finance",
+      null
+    ],
+    "same_run_id": false,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "finance",
+    "first_classified_won": null,
+    "correct_for_payment": true
+  },
+  {
+    "mode": "explicit",
+    "classifier_completions": [],
+    "classification_count": 0,
+    "late_classification": false,
+    "admitted_role": "procurement",
+    "post_statuses": [
+      200,
+      409
+    ],
+    "caller_roles": [
+      null,
+      "procurement"
+    ],
+    "same_run_id": false,
+    "runs": 1,
+    "business_calls": 1,
+    "model_role": "procurement",
+    "first_classified_won": null,
+    "correct_for_payment": false
+  }
+]
