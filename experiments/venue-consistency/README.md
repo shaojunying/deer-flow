@@ -22,3 +22,9 @@ The assertion is scoped to a strict JSON response and synthetic materials. No cl
 ## Local verification
 
 The two stale trials failed only the semantic check. The corrected trials passed all checks. The input and both delivered files had identical bytes across the four local Gateway runs. The script uses no live model. Codex assisted with the synthetic data, probe, validation and documentation.
+
+## Replay without the Gateway
+
+Run `python3 -I portable.py` with Python 3.10+ to check the fixed reference panel without importing DeerFlow. The offline check compares exact failure reasons, including cases where a correct file was never presented. It does not run the model or verify an archive seal.
+
+To check a trusted export for this same task, use `python3 -I portable.py /path/to/export`. Supply `evidence.json` in the reference fixture format, the two files under `outputs/`, and a separate `delivered.json` array of paths confirmed by the delivery layer, for example `["outputs/public.json", "outputs/internal.json"]`. Do not infer delivery from directory contents. The reference panel uses its own declared delivery fixtures. The tool emits verdicts without echoing the files or conversation. Exit 0 means pass, 1 means a behavior mismatch and 2 means the evidence could not be evaluated. Keep real archives private.
